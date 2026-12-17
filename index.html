@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Synthestudio — Cywoodsdev Offline Synthesizer Studio</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <meta name="description" content="Synthestudio by Cywoodsdev: 100% offline Android synthesizer studio with 126 sounds, 15 FX, 40 rhythms, sample packs, MIDI, and 24-bit stereo WAV export." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <span></span><span class="dim"></span>
+          <span class="dim"></span><span class="dot"></span>
+        </span>
+        <span>SYNTHESTUDIO</span>
+      </a>
+      <nav class="nav">
+        <a href="#features" data-pt="Recursos" data-en="Features">Recursos</a>
+        <a href="#themes" data-pt="Paletas" data-en="Themes">Paletas</a>
+        <a href="privacy.html" data-pt="Privacidade" data-en="Privacy">Privacidade</a>
+        <button id="langToggle" class="lang-btn" type="button">EN</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <div class="pill">
+          <span class="pill-dot"></span>
+          <span data-pt="CYWOODSDEV · ANDROID · 100% OFFLINE" data-en="CYWOODSDEV · ANDROID · 100% OFFLINE">CYWOODSDEV · ANDROID · 100% OFFLINE</span>
+        </div>
+        <h1 data-pt="Estúdio sintetizador tátil no seu bolso." data-en="A tactile synthesizer studio in your pocket.">Estúdio sintetizador tátil no seu bolso.</h1>
+        <p class="hero-sub"
+           data-pt="Toque acordes completos, arpejos, dedilhados e drones com resposta imediata. 126 sons, 15 efeitos em cadeia, 40 ritmos, kits de samples, MIDI e gravação WAV estéreo de 24 bits."
+           data-en="Play full chords, arpeggios, strums, and drones with zero-latency touch. 126 sounds, 15 chainable FX, 40 rhythms, sample packs, MIDI, and 24-bit stereo WAV recording.">
+          Toque acordes completos, arpejos, dedilhados e drones com resposta imediata. 126 sons, 15 efeitos em cadeia, 40 ritmos, kits de samples, MIDI e gravação WAV estéreo de 24 bits.
+        </p>
+        <div class="cta-row">
+          <a class="btn-primary" href="https://play.google.com/store/apps/details?id=com.cywoodsdev.synthestudio" target="_blank" rel="noopener">
+            <span data-pt="Disponível no Google Play" data-en="Get it on Google Play">Disponível no Google Play</span>
+          </a>
+          <a class="btn-secondary" href="privacy.html" data-pt="Política de Privacidade" data-en="Privacy Policy">Política de Privacidade</a>
+        </div>
+        <div class="meta-strip">
+          <span data-pt="COMPRA ÚNICA" data-en="ONE-TIME PURCHASE">COMPRA ÚNICA</span>
+          <span data-pt="SEM ASSINATURAS" data-en="NO SUBSCRIPTIONS">SEM ASSINATURAS</span>
+          <span data-pt="SEM CONTA" data-en="NO ACCOUNT">SEM CONTA</span>
+          <span data-pt="SEM ANÚNCIOS" data-en="NO ADS">SEM ANÚNCIOS</span>
+        </div>
+      </div>
+
+      <div>
+        <div id="devicePreview" class="device-card">
+          <div class="device-topbar">
+            <span>SYNTHESTUDIO · <strong id="previewThemeName">MONO CARBON</strong></span>
+            <span>C3 · ANALOG LEAD</span>
+          </div>
+          <div class="scope-line"><div class="scope-bar"></div></div>
+          <div class="pad-matrix">
+            <div class="pad-cell root"><span class="pad-tag">ROOT</span><strong>C3</strong></div>
+            <div class="pad-cell"><span class="pad-tag">SCL</span><strong>D3</strong></div>
+            <div class="pad-cell"><span class="pad-tag">SCL</span><strong>E3</strong></div>
+            <div class="pad-cell"><span class="pad-tag">SCL</span><strong>F3</strong></div>
+            <div class="pad-cell"><span class="pad-tag">SCL</span><strong>G3</strong></div>
+            <div class="pad-cell"><span class="pad-tag">SCL</span><strong>A3</strong></div>
+            <div class="pad-cell"><span class="pad-tag">SCL</span><strong>B3</strong></div>
+            <div class="pad-cell root"><span class="pad-tag">ROOT</span><strong>C4</strong></div>
+          </div>
+        </div>
+        <div id="themes" class="theme-switcher">
+          <button class="theme-chip active" type="button" data-theme="MONO CARBON" data-bg="#14161A" data-cell="#1B1E23" data-text="#F2F4F7" data-accent="#E54D2E" data-border="#262A31">
+            <span class="swatch" style="background:#E54D2E"></span>MONO CARBON
+          </button>
+          <button class="theme-chip" type="button" data-theme="SLATE NOIR" data-bg="#161A20" data-cell="#1D222B" data-text="#EEF2F8" data-accent="#60A5FA" data-border="#28303D">
+            <span class="swatch" style="background:#60A5FA"></span>SLATE NOIR
+          </button>
+          <button class="theme-chip" type="button" data-theme="STONE PAPER" data-bg="#EAE8E1" data-cell="#F5F4F0" data-text="#18191B" data-accent="#DC2626" data-border="#D5D2C8">
+            <span class="swatch" style="background:#DC2626"></span>STONE PAPER
+          </button>
+          <button class="theme-chip" type="button" data-theme="DEEP OLIVE" data-bg="#151A17" data-cell="#1C231F" data-text="#EFF5F1" data-accent="#4ADE80" data-border="#27322B">
+            <span class="swatch" style="background:#4ADE80"></span>DEEP OLIVE
+          </button>
+          <button class="theme-chip" type="button" data-theme="SAND INK" data-bg="#E0DBD0" data-cell="#EAE6DD" data-text="#1C1915" data-accent="#D97706" data-border="#C9C2B4">
+            <span class="swatch" style="background:#D97706"></span>SAND INK
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <h2 class="section-title" data-pt="Feito para criar música sem distrações" data-en="Built for distraction-free music creation">Feito para criar música sem distrações</h2>
+      <p class="section-desc" data-pt="Motor Web Audio em tempo real com controle tátil multi-toque." data-en="Real-time Web Audio DSP engine with multi-touch tactile pads.">Motor Web Audio em tempo real com controle tátil multi-toque.</p>
+      <div class="features-grid">
+        <div class="feature-card">
+          <h3 data-pt="126 Sons & Texturas" data-en="126 Sounds & Textures">126 Sons & Texturas</h3>
+          <p data-pt="Leads analógicos, sub graves, pads ambientes, plucks, órgãos e FM." data-en="Analog leads, deep sub basses, ambient pads, plucks, organs, and FM keys.">Leads analógicos, sub graves, pads ambientes, plucks, órgãos e FM.</p>
+        </div>
+        <div class="feature-card">
+          <h3 data-pt="Cadeia com 15 Efeitos" data-en="15-Effect Chain">Cadeia com 15 Efeitos</h3>
+          <p data-pt="Combine até 6 módulos simultâneos: delay, reverb, chorus, drive, phaser e filtro." data-en="Combine up to 6 active modules: delay, reverb, chorus, drive, phaser, and filter.">Combine até 6 módulos simultâneos: delay, reverb, chorus, drive, phaser e filtro.</p>
+        </div>
+        <div class="feature-card">
+          <h3 data-pt="40 Ritmos & Samples" data-en="40 Rhythms & Samples">40 Ritmos & Samples</h3>
+          <p data-pt="Grooves eletrônicos e lo-fi sincronizados com pads de samples pré-decodificados." data-en="Electronic and lo-fi grooves synced with zero-latency pre-decoded sample pads.">Grooves eletrônicos e lo-fi sincronizados com pads de samples pré-decodificados.</p>
+        </div>
+        <div class="feature-card">
+          <h3 data-pt="Acordes, Arp, Strum & Drone" data-en="Chords, Arp, Strum & Drone">Acordes, Arp, Strum & Drone</h3>
+          <p data-pt="Deslize o dedo entre as teclas para trocar de tom com suavidade e precisão." data-en="Slide across pads to glide through scales, chords, and arpeggios smoothly.">Deslize o dedo entre as teclas para trocar de tom com suavidade e precisão.</p>
+        </div>
+        <div class="feature-card">
+          <h3 data-pt="MIDI USB & Bluetooth" data-en="USB & BLE MIDI">MIDI USB & Bluetooth</h3>
+          <p data-pt="Conecte teclados e controladores MIDI compatíveis diretamente no Android." data-en="Connect compatible USB and Bluetooth MIDI controllers directly on Android.">Conecte teclados e controladores MIDI compatíveis diretamente no Android.</p>
+        </div>
+        <div class="feature-card">
+          <h3 data-pt="WAV Estéreo 24-bit" data-en="24-bit Stereo WAV">WAV Estéreo 24-bit</h3>
+          <p data-pt="Grave suas ideias offline e compartilhe o arquivo WAV quando quiser." data-en="Record your sessions offline and export 24-bit stereo WAV files anytime.">Grave suas ideias offline e compartilhe o arquivo WAV quando quiser.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="offline-box">
+        <div>
+          <h2 class="section-title" data-pt="Privacidade absoluta por padrão" data-en="Absolute privacy by design">Privacidade absoluta por padrão</h2>
+          <p data-pt="Sem permissão de internet, sem rastreamento, sem contas. Tudo fica no seu aparelho." data-en="No INTERNET permission, no tracking SDKs, no accounts. Everything stays on your device.">Sem permissão de internet, sem rastreamento, sem contas. Tudo fica no seu aparelho.</p>
+        </div>
+        <a class="btn-secondary" href="privacy.html" data-pt="Ler Política Completa" data-en="Read Full Policy">Ler Política Completa</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Cywoodsdev · Synthestudio (<code>com.cywoodsdev.synthestudio</code>)</span>
+      <a href="privacy.html" data-pt="Política de Privacidade" data-en="Privacy Policy">Política de Privacidade</a>
+    </div>
+  </footer>
+
+  <script>
+    const langBtn = document.getElementById('langToggle');
+    let lang = 'pt';
+    langBtn.addEventListener('click', () => {
+      lang = lang === 'pt' ? 'en' : 'pt';
+      langBtn.textContent = lang === 'pt' ? 'EN' : 'PT';
+      document.documentElement.lang = lang === 'pt' ? 'pt-BR' : 'en';
+      document.querySelectorAll('[data-pt][data-en]').forEach(el => {
+        el.textContent = el.getAttribute('data-' + lang);
+      });
+    });
+
+    const preview = document.getElementById('devicePreview');
+    const previewName = document.getElementById('previewThemeName');
+    document.querySelectorAll('.theme-chip').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.theme-chip').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        previewName.textContent = btn.dataset.theme;
+        preview.style.background = btn.dataset.bg;
+        preview.style.color = btn.dataset.text;
+        preview.style.borderColor = btn.dataset.border;
+        preview.querySelector('.scope-bar').style.background = btn.dataset.accent;
+        preview.querySelectorAll('.pad-cell').forEach(c => {
+          c.style.background = btn.dataset.cell;
+          c.style.borderColor = c.classList.contains('root') ? btn.dataset.accent : btn.dataset.border;
+        });
+        preview.querySelectorAll('.pad-tag').forEach(t => {
+          t.style.color = btn.dataset.accent;
+        });
+      });
+    });
+  </script>
+</body>
+</html>
